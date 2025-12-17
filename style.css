@@ -1,0 +1,12 @@
+ body {
+            background-color: #cb9f9f;
+            color: white;
+            font-family: Arial;
+        }
+        .video-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            padding: 50px;
+        }
+      
